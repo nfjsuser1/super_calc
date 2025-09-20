@@ -1,0 +1,35 @@
+* {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #333;
+}
+
+.title {
+    position: relative;
+    left: 300px;
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    width: 400px;
+}
+
+form {
+  margin-top: 20px;
+}
+
+input[type="text"] {
+  padding: 5px;
+  margin-right: 5px;
+}
+
+input[type="button"] {
+  padding: 5px 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+input[type="button"]:hover {
+  background-color: #45a049;
+}
